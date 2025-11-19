@@ -1,10 +1,8 @@
 import io.appium.java_client.android.AndroidDriver;
 import org.junit.Test;
 import org.openqa.selenium.By;
-import org.openqa.selenium.remote.DesiredCapabilities;
 import java.net.MalformedURLException;
 import java.net.URL;
-import io.appium.java_client.android.AndroidDriver;
 import io.appium.java_client.android.options.UiAutomator2Options;
 
 public class mobile {
@@ -41,5 +39,7 @@ public class mobile {
         // Assertion
         driver.findElement(By.id("com.fghilmany.dietmealapp:id/tv_header_name")).isDisplayed();
 
+        // Close
+        driver.quit();
     }
 }
